@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MemoHub | Project Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: radial-gradient(circle at top right, #e0e7ff, #ffffff);
+            min-height: 100vh;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center p-6 text-slate-800">
+    
+    <div class="max-w-4xl w-full">
+        <!-- Header -->
+        <header class="text-center mb-12 animate-fade-in">
+            <div class="inline-block p-3 bg-indigo-600 rounded-2xl mb-4 shadow-lg animate-float">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-8.5"/><path d="M15 13l-3-3l3 3zm0 0l3-3l-3 3zm0 0v6v-6zm0 0H9h6z"/><path d="M18 2l4 4-4 4"/></svg>
+            </div>
+            <h1 class="text-5xl font-bold text-slate-900 tracking-tight mb-2">MemoHub</h1>
+            <p class="text-xl text-slate-500 font-light italic">Your Personal Notes & Bookmark Universe</p>
+        </header>
+
+        <!-- Main Hub Grid -->
+        <div class="grid md:grid-cols-2 gap-8">
+            
+            <!-- Frontend Card -->
+            <div class="glass p-8 rounded-3xl transition-all hover:scale-[1.02] cursor-pointer group">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 bg-indigo-100 text-indigo-600 rounded-xl mr-4 group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold">Frontend App</h2>
+                </div>
+                <p class="text-slate-600 mb-6 leading-relaxed">Experience a stunning Next.js 14 interface with glassmorphism, real-time search, and smooth animations.</p>
+                <div class="flex flex-col space-y-3">
+                    <div class="flex items-center text-sm text-slate-400">
+                        <span class="w-2 h-2 bg-green-400 rounded-full mr-2"></span> Next.js 14 App Router
+                    </div>
+                    <a href="http://localhost:3000" target="_blank" class="block w-full text-center py-3 bg-indigo-600 text-white rounded-xl font-semibold shadow-md hover:bg-indigo-700 transition-all">Launch Application</a>
+                </div>
+            </div>
+
+            <!-- Backend Card -->
+            <div class="glass p-8 rounded-3xl transition-all hover:scale-[1.02] cursor-pointer group">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 bg-slate-100 text-slate-600 rounded-xl mr-4 group-hover:bg-slate-800 group-hover:text-white transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" /></svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold">Backend API</h2>
+                </div>
+                <p class="text-slate-600 mb-6 leading-relaxed">Robust Node.js & Express server with JWT security, MongoDB integration, and Smart Mock Fallback.</p>
+                <div class="flex flex-col space-y-3">
+                    <div class="flex items-center text-sm text-slate-400">
+                        <span class="w-2 h-2 bg-indigo-400 rounded-full mr-2"></span> Express + MongoDB + JWT
+                    </div>
+                    <a href="http://localhost:5000/api/health" target="_blank" class="block w-full text-center py-3 bg-slate-800 text-white rounded-xl font-semibold shadow-md hover:bg-slate-900 transition-all">Check API Health</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-16 text-center border-t border-slate-200 pt-8">
+            <p class="text-slate-400 text-sm mb-4">Developed with ❤️ for Advanced Full-Stack Organization</p>
+            <div class="flex justify-center space-x-6">
+                <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-bold rounded-full border border-indigo-100 uppercase tracking-widest">Mock Mode Enabled</span>
+                <span class="px-3 py-1 bg-slate-50 text-slate-600 text-xs font-bold rounded-full border border-slate-200 uppercase tracking-widest">Ready for Production</span>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
